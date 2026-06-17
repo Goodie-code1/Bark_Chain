@@ -9,11 +9,11 @@
         .gradient-text { background: linear-gradient(to right, #fbbf24, #d97706); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
     </style>
 </head>
-<body class="bg-[#0f172a] text-white font-sans selection:bg-yellow-500/30">
+<body class="bg-[#0f172a] text-white font-sans selection:bg-yellow-500/30 overflow-x-hidden">
 
-    <!-- Navigation Header -->
+    <!-- Navigation -->
     <nav class="sticky top-0 bg-[#0f172a]/90 backdrop-blur-md z-50 border-b border-slate-800">
-        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
             <h1 class="text-xl font-black italic text-yellow-500">BARKCHAIN</h1>
             <div class="hidden md:flex space-x-6 text-sm font-bold text-slate-400">
                 <a href="#about" class="hover:text-yellow-500 transition">About</a>
@@ -28,12 +28,12 @@
 
     <!-- Hero / About -->
     <header id="about" class="max-w-4xl mx-auto px-6 py-20 text-center">
-        <h2 class="text-6xl md:text-8xl font-black mb-8 leading-tight">No Leash. <br>Just <span class="gradient-text">Dominance.</span></h2>
-        <p class="text-xl text-slate-400 mb-10 max-w-2xl mx-auto">BarkChain is the apex predator of the Solana ecosystem. We don't chase trends, we set the pace. A decentralized, raider-first protocol for those who actually build and lead.</p>
+        <h2 class="text-5xl md:text-8xl font-black mb-8 leading-tight">No Leash. <br>Just <span class="gradient-text">Dominance.</span></h2>
+        <p class="text-xl text-slate-400 mb-10 max-w-2xl mx-auto">BarkChain is the apex predator of the Solana ecosystem. We don't chase trends—we set the pace. A decentralized, raider-first protocol for those who actually build and lead.</p>
         
-        <div onclick="copy()" class="cursor-pointer bg-slate-900/50 p-6 rounded-2xl border border-yellow-500/20 hover:border-yellow-500/50 transition shadow-2xl inline-block">
+        <div onclick="copy()" class="cursor-pointer bg-slate-900/50 p-6 rounded-2xl border border-yellow-500/20 hover:border-yellow-500/50 transition shadow-2xl inline-block w-full max-w-lg">
             <p class="text-[10px] text-yellow-500 font-bold uppercase tracking-[0.2em] mb-2">Click to claim the CA</p>
-            <code id="ca" class="text-yellow-300 font-mono text-lg">8xZ7BarkChain999SolanaChainAddress123</code>
+            <code id="ca" class="text-yellow-300 font-mono text-base md:text-lg break-all">8xZ7BarkChain999SolanaChainAddress123</code>
         </div>
     </header>
 
@@ -100,7 +100,7 @@
         </div>
     </section>
 
-    <!-- Footer / Portfolio Credit -->
+    <!-- Footer -->
     <footer class="text-center py-20 text-slate-500 text-sm px-6">
         <p class="mb-2 italic">Note: This project is a portfolio showcase to demonstrate my skills as a web developer.</p>
         <p>Built with precision by <span class="text-yellow-500 font-bold">@Ziva_builds</span></p>
@@ -108,9 +108,15 @@
 
     <script>
         function copy() {
-            const text = document.getElementById("ca").innerText;
-            navigator.clipboard.writeText(text);
-            alert("Contract Address Copied!");
+            const ca = document.getElementById("ca");
+            navigator.clipboard.writeText(ca.innerText);
+            const original = ca.innerText;
+            ca.innerText = "COPIED!";
+            ca.classList.add("text-green-400");
+            setTimeout(() => {
+                ca.innerText = original;
+                ca.classList.remove("text-green-400");
+            }, 1500);
         }
     </script>
 </body>
