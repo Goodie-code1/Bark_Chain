@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BarkChain | The Alpha Pack</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .gradient-text { background: linear-gradient(to right, #fbbf24, #d97706); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    </style>
+</head>
+<body class="bg-[#0f172a] text-white font-sans selection:bg-yellow-500/30">
+
+    <!-- Navigation Header -->
+    <nav class="sticky top-0 bg-[#0f172a]/90 backdrop-blur-md z-50 border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-black italic text-yellow-500">BARKCHAIN</h1>
+            <div class="hidden md:flex space-x-6 text-sm font-bold text-slate-400">
+                <a href="#about" class="hover:text-yellow-500 transition">About</a>
+                <a href="#ecosystem" class="hover:text-yellow-500 transition">Ecosystem</a>
+                <a href="#tokenomics" class="hover:text-yellow-500 transition">Tokenomics</a>
+                <a href="#roadmap" class="hover:text-yellow-500 transition">Roadmap</a>
+                <a href="#next" class="hover:text-yellow-500 transition">What Next</a>
+                <a href="#join" class="hover:text-yellow-500 transition">Join Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero / About -->
+    <header id="about" class="max-w-4xl mx-auto px-6 py-20 text-center">
+        <h2 class="text-6xl md:text-8xl font-black mb-8 leading-tight">No Leash. <br>Just <span class="gradient-text">Dominance.</span></h2>
+        <p class="text-xl text-slate-400 mb-10 max-w-2xl mx-auto">BarkChain is the apex predator of the Solana ecosystem. We don't chase trends—we set the pace. A decentralized, raider-first protocol for those who actually build and lead.</p>
+        
+        <div onclick="copy()" class="cursor-pointer bg-slate-900/50 p-6 rounded-2xl border border-yellow-500/20 hover:border-yellow-500/50 transition shadow-2xl inline-block">
+            <p class="text-[10px] text-yellow-500 font-bold uppercase tracking-[0.2em] mb-2">Click to claim the CA</p>
+            <code id="ca" class="text-yellow-300 font-mono text-lg">8xZ7BarkChain999SolanaChainAddress123</code>
+        </div>
+    </header>
+
+    <!-- Ecosystem -->
+    <section id="ecosystem" class="max-w-5xl mx-auto px-6 py-20 text-center">
+        <h3 class="text-4xl font-black mb-12">The Ecosystem</h3>
+        <p class="text-slate-400 max-w-2xl mx-auto italic">Forget the noise. BarkChain is built for the ground-level operators. We turn community raiding into institutional-grade impact. We aren't just a token; we are the infrastructure for the next generation of degens and builders.</p>
+    </section>
+
+    <!-- Tokenomics -->
+    <section id="tokenomics" class="max-w-5xl mx-auto px-6 py-20 text-center">
+        <h3 class="text-4xl font-black mb-12">Tokenomics</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="bg-slate-900/40 p-6 rounded-2xl border border-slate-800"><p class="text-slate-400 text-sm">Supply</p><p class="text-2xl font-bold">1B</p></div>
+            <div class="bg-slate-900/40 p-6 rounded-2xl border border-slate-800"><p class="text-slate-400 text-sm">Tax</p><p class="text-2xl font-bold">0%</p></div>
+            <div class="bg-slate-900/40 p-6 rounded-2xl border border-slate-800"><p class="text-slate-400 text-sm">LP</p><p class="text-2xl font-bold">Locked</p></div>
+            <div class="bg-slate-900/40 p-6 rounded-2xl border border-slate-800"><p class="text-slate-400 text-sm">Ownership</p><p class="text-2xl font-bold">Renounced</p></div>
+        </div>
+    </section>
+
+    <!-- Roadmap -->
+    <section id="roadmap" class="max-w-5xl mx-auto px-6 py-20">
+        <h3 class="text-4xl font-black mb-16 text-center">The Roadmap</h3>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-slate-900/40 p-8 rounded-3xl border border-slate-800 hover:border-yellow-500/20 transition">
+                <span class="text-yellow-500 font-bold block mb-4">STAGE 01: THE KENNEL</span>
+                <ul class="text-slate-400 space-y-3">
+                    <li>✓ Stealth launch initiated.</li>
+                    <li>✓ Core raider pack assembled.</li>
+                    <li>✓ Community presence locked.</li>
+                </ul>
+            </div>
+            <div class="bg-slate-900/40 p-8 rounded-3xl border border-slate-800 hover:border-yellow-500/20 transition">
+                <span class="text-yellow-500 font-bold block mb-4">STAGE 02: THE CHASE</span>
+                <ul class="text-slate-400 space-y-3">
+                    <li>→ Aggressive raiding protocols.</li>
+                    <li>→ Trending on every major terminal.</li>
+                    <li>→ Influencer alignment.</li>
+                </ul>
+            </div>
+            <div class="bg-slate-900/40 p-8 rounded-3xl border border-slate-800 hover:border-yellow-500/20 transition">
+                <span class="text-yellow-500 font-bold block mb-4">STAGE 03: THE ALPHA</span>
+                <ul class="text-slate-400 space-y-3">
+                    <li>→ DAO integration for governance.</li>
+                    <li>→ Major CEX liquidity pools.</li>
+                    <li>→ Total market saturation.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- What Next -->
+    <section id="next" class="max-w-4xl mx-auto px-6 py-20 text-center bg-slate-900/20 rounded-3xl border border-slate-800">
+        <h3 class="text-4xl font-black mb-6">What Next?</h3>
+        <p class="text-slate-400">The pack is constantly evolving. Future updates include community governance tools, multi-chain bridges, and exclusive NFT utility for top-tier raiders.</p>
+    </section>
+
+    <!-- Join Us -->
+    <section id="join" class="max-w-4xl mx-auto px-6 py-20 text-center">
+        <div class="bg-yellow-500 rounded-3xl p-12 shadow-2xl">
+            <h3 class="text-4xl font-black text-black mb-6">Join The Pack</h3>
+            <p class="text-black/80 mb-8">Follow the latest movements.</p>
+            <a href="https://x.com/Ziva_builds" class="inline-block bg-black text-white px-10 py-4 rounded-full font-bold hover:bg-slate-950 transition">Follow @Ziva_builds</a>
+        </div>
+    </section>
+
+    <!-- Footer / Portfolio Credit -->
+    <footer class="text-center py-20 text-slate-500 text-sm px-6">
+        <p class="mb-2 italic">Note: This project is a portfolio showcase to demonstrate my skills as a web developer.</p>
+        <p>Built with precision by <span class="text-yellow-500 font-bold">@Ziva_builds</span></p>
+    </footer>
+
+    <script>
+        function copy() {
+            const text = document.getElementById("ca").innerText;
+            navigator.clipboard.writeText(text);
+            alert("Contract Address Copied!");
+        }
+    </script>
+</body>
+</html>
